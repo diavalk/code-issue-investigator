@@ -1,0 +1,32 @@
+[
+  {
+    "path": "services/checkout/coupon_service.py",
+    "module": "coupon_service",
+    "tags": ["checkout", "coupon", "discount", "null-check"],
+    "snippet": "discount = coupon.discount.amount\nif discount > subtotal:\n    discount = subtotal"
+  },
+  {
+    "path": "services/checkout/checkout_handler.py",
+    "module": "checkout_handler",
+    "tags": ["checkout", "request-flow"],
+    "snippet": "totals = coupon_service.apply_coupon(cart, coupon_code)\nreturn payment_gateway.charge(totals)"
+  },
+  {
+    "path": "services/dashboard/authz.py",
+    "module": "authz",
+    "tags": ["dashboard", "authorization", "403", "roles"],
+    "snippet": "if 'analytics:read' not in user.roles:\n    raise PermissionError('missing role analytics:read')"
+  },
+  {
+    "path": "services/search/catalog_client.py",
+    "module": "catalog_client",
+    "tags": ["search", "timeout", "retry", "client"],
+    "snippet": "response = http_client.get(url, timeout=3.0)\nif response.timed_out:\n    retry_catalog_request()"
+  },
+  {
+    "path": "services/search/cache.py",
+    "module": "cache",
+    "tags": ["search", "cache", "latency"],
+    "snippet": "if cache_key not in cache:\n    return catalog_client.fetch(query)"
+  }
+]

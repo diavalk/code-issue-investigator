@@ -1,0 +1,32 @@
+[
+  {
+    "service": "checkout-service",
+    "level": "ERROR",
+    "message": "Checkout failed after coupon application",
+    "exception": "AttributeError: 'NoneType' object has no attribute 'amount'"
+  },
+  {
+    "service": "checkout-service",
+    "level": "INFO",
+    "message": "Coupon payload missing discount object for campaign SPRING25",
+    "exception": ""
+  },
+  {
+    "service": "dashboard-service",
+    "level": "WARN",
+    "message": "403 returned while loading admin chart dataset",
+    "exception": "PermissionError: missing role analytics:read"
+  },
+  {
+    "service": "search-service",
+    "level": "ERROR",
+    "message": "Upstream catalog query timeout after 3000ms",
+    "exception": "TimeoutError: catalog backend did not respond"
+  },
+  {
+    "service": "search-service",
+    "level": "WARN",
+    "message": "Retry storm detected on search cache miss",
+    "exception": ""
+  }
+]

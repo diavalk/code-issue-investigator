@@ -1,0 +1,23 @@
+[
+  {
+    "id": "ISSUE-1001",
+    "title": "Checkout API returns 500 after coupon applied",
+    "service": "checkout-service",
+    "severity": "high",
+    "keywords": ["checkout", "coupon", "discount", "500"]
+  },
+  {
+    "id": "ISSUE-1002",
+    "title": "Dashboard charts fail to load for admin users",
+    "service": "dashboard-service",
+    "severity": "medium",
+    "keywords": ["dashboard", "charts", "admin", "403"]
+  },
+  {
+    "id": "ISSUE-1003",
+    "title": "Search page intermittently times out",
+    "service": "search-service",
+    "severity": "high",
+    "keywords": ["search", "timeout", "latency", "intermittent"]
+  }
+]
